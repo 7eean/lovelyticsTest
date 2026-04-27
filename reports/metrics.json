@@ -1,0 +1,18 @@
+{
+  "fraud_model": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "test_rows": 25.0,
+    "positive_rate_test": 0.48
+  },
+  "purchase_model": {
+    "mae": 5.90805570177829,
+    "rmse": 11.718715571286673,
+    "r2": 0.9931767416483146,
+    "test_rows": 25.0,
+    "target_mean_test": 341.694
+  }
+}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local artifacts
+.streamlit/secrets.toml
+*.log
+
+# Keep generated model/report artifacts small and reproducible.
+# For this assessment, models/ and reports/ are intentionally allowed.

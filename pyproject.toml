@@ -1,0 +1,8 @@
+[project]
+name = "financial-ai-agent-lovelytics"
+version = "1.0.0"
+description = "Local-first financial AI agent prototype for fraud analysts"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
